@@ -455,6 +455,19 @@ dialog form{text-align:right;margin-top:10px}
   .js .timeline li.in.active{transform:none}
   .depth{display:none}
 }
+/* pinned projects */
+.pinned{position:relative;margin-top:44px}
+.pinned-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 18px;margin-bottom:18px}
+.pinned-head h2{font-family:"Orbitron",sans-serif;font-size:clamp(1.5rem,3.4vw,2.2rem);font-weight:800;text-transform:uppercase;margin:0;letter-spacing:.02em}
+.pinned-head p{color:var(--muted);margin:0}
+.pinned-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.pinned-card{padding:26px}
+.pinned-card h3{margin-top:8px}
+.pinned-card p{color:var(--muted);margin:0 0 14px}
+.pinned-card p strong{color:var(--text)}
+.pinned-card .cta-row{margin-top:18px}
+.pin-badge{font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.18em;color:#04121c;background:var(--gold);padding:4px 10px;text-transform:uppercase}
+@media(max-width:860px){.pinned-grid{grid-template-columns:1fr}}
 
 </style>
 <link rel="preload" as="image" href="assets/neon-key-art.f147075d.svg" fetchpriority="high">
@@ -543,6 +556,46 @@ dialog form{text-align:right;margin-top:10px}
       <p>Founders, game devs, AI builders — if you're building something real, I want in. If it's a pitch deck with a countdown timer, I will spot the technique. It's a whole log now.</p>
       <a href="mailto:isha.arjun28@gmail.com?subject=Collab%20idea">isha.arjun28@gmail.com →</a>
     </div>
+    <section class="pinned" id="pinned" aria-labelledby="pinned-h">
+      <div class="pinned-head">
+        <p class="eyebrow">Pinned · Start here</p>
+        <h2 id="pinned-h">📌 Most exciting, live right now</h2>
+        <p>The four to click first. Everything below is the full story.</p>
+      </div>
+      <div class="pinned-grid">
+        <article class="card pinned-card">
+          <span class="pin-badge">📌 Pinned · Game</span>
+          <h3>Neon Aether</h3>
+          <p><strong>16-bit sci-fi platformer in Godot.</strong> Demo levels 1–50 playable in your browser now; full game $5.99, planned release 10 Feb 2027 on Steam.</p>
+          <div class="spacer"></div>
+          <div class="cta-row">
+            <a class="btn magenta small" href="https://neonaether.itch.io/neon-aether-levels-1-50" target="_blank" rel="noopener">Play the demo ↗</a>
+            <a class="btn small" href="https://neonaether.netlify.app" target="_blank" rel="noopener">Official site + waitlist ↗</a>
+          </div>
+        </article>
+        <article class="card pinned-card">
+          <span class="pin-badge">📌 Pinned · Live product</span>
+          <h3>MacCompat</h3>
+          <p><strong>Free Mac compatibility database</strong> — ~639 apps from 2,373 sources (as of Dec 2026). Will it run on your Mac? Check before it embarrasses you both.</p>
+          <div class="spacer"></div>
+          <div class="cta-row"><a class="btn primary small" href="https://maccompat.vercel.app" target="_blank" rel="noopener">Try MacCompat ↗</a></div>
+        </article>
+        <article class="card pinned-card">
+          <span class="pin-badge">📌 Pinned · AI / RAG</span>
+          <h3>Asia Kitchen RAG Assistant</h3>
+          <p><strong>10/10 manual, zero hallucinations in testing.</strong> Retrieval assistant answering from real restaurant data, with a receipt for every answer.</p>
+          <div class="spacer"></div>
+          <div class="cta-row"><a class="btn primary small" href="https://drive.google.com/file/d/13Yli-22c3mDiKuIImkWjNrH1U6P1nZ9i/view?usp=sharing" target="_blank" rel="noopener">Open the Colab notebook ↗</a></div>
+        </article>
+        <article class="card pinned-card">
+          <span class="pin-badge">📌 Pinned · 3D tool</span>
+          <h3>Project Holo</h3>
+          <p><strong>Browser 3D engineering workbench</strong> — build, inspect and export scenes, with optional webcam hand-tracking. Runs right in your browser.</p>
+          <div class="spacer"></div>
+          <div class="cta-row"><a class="btn primary small" href="https://project-holo.vercel.app" target="_blank" rel="noopener">Open Project Holo ↗</a></div>
+        </article>
+      </div>
+    </section>
   </div>
 </header>
 
