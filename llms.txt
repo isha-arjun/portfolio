@@ -1,0 +1,15 @@
+# Isha Arjun
+
+> Founder and builder based in Kolkata, India. Builds games, AI systems, and tools, then checks whether anyone actually wants them.
+
+## Key projects
+- [Neon Aether](https://neonaether.netlify.app): 16-bit sci-fi 2D platformer in Godot. Protagonist Andrew portals to Aethelgard. Demo levels 1-50 live on itch.io. Release 10 February 2027, $5.99, itch.io now and Steam planned.
+- [Neon Aether demo](https://neonaether.itch.io/neon-aether-levels-1-50)
+- [MacCompat](https://maccompat.vercel.app): free Mac compatibility database, around 639 apps and 2,373 sources.
+- Asia Kitchen RAG Assistant: BM25 + FAISS retrieval, cross-encoder reranking, 9/10 automated and 10/10 manual test scores, zero hallucinations in testing.
+- SCRIPTOR: autonomous handwriting-robot project, simulation stage.
+- [GitHub](https://github.com/isha-arjun): 28 own repositories plus forks.
+
+## Contact
+- Collaborations: isha.arjun28@gmail.com
+- Portfolio: https://isha-arjun-portfolio.vercel.app/
