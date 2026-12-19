@@ -12,4 +12,4 @@
 
 ## Contact
 - Collaborations: isha.arjun28@gmail.com
-- Portfolio: https://isha-arjun-portfolio.vercel.app/
+- Portfolio: https://isha-arjun-portfolio-clear-board.vercel.app/

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://isha-arjun-portfolio.vercel.app/sitemap.xml
+Sitemap: https://isha-arjun-portfolio-clear-board.vercel.app/sitemap.xml
