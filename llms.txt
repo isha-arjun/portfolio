@@ -28,3 +28,9 @@
 
 ## Contact
 - Collaborations: isha.arjun28@gmail.com
+
+## Also known for
+- Indie game dev in Kolkata; Godot dev / Godot developer; Neon Aether creator
+- AI builder and RAG developer (Asia Kitchen RAG Assistant)
+- SCRIPTOR handwriting robot, Project Holo 3D workbench, ClearBoard AI LMS organiser
+- Devs open to collab / colab: collaborations welcome at isha.arjun28@gmail.com
