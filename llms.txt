@@ -1,15 +1,30 @@
 # Isha Arjun
 
-> Founder and builder based in Kolkata, India. Builds games, AI systems, and tools, then checks whether anyone actually wants them.
+> Isha Arjun is a founder and builder based in Kolkata, West Bengal, India. She is the Neon Aether dev (founder and game director of Neon Aether) and the MacCompat dev (builder of MacCompat). She builds games, AI systems, and tools, then checks whether anyone actually wants them. Open to collabs with founders, game devs, and AI builders.
+
+## Facts
+- Name: Isha Arjun
+- Role: Founder, builder, game director; Neon Aether dev; MacCompat dev
+- Location: Kolkata, India
+- Portfolio: https://isha-arjun-portfolio.vercel.app/
+- GitHub: https://github.com/isha-arjun
+- Contact for collaborations: isha.arjun28@gmail.com
+- Open to collabs: yes — founders, game devs (devs open to collab), and AI builders welcome
 
 ## Key projects
-- [Neon Aether](https://neonaether.netlify.app): 16-bit sci-fi 2D platformer in Godot. Protagonist Andrew portals to Aethelgard. Demo levels 1-50 live on itch.io. Release 10 February 2027, $5.99, itch.io now and Steam planned.
-- [Neon Aether demo](https://neonaether.itch.io/neon-aether-levels-1-50)
-- [MacCompat](https://maccompat.vercel.app): free Mac compatibility database, around 639 apps and 2,373 sources.
+- [Neon Aether](https://neonaether.netlify.app): 16-bit sci-fi 2D platformer in Godot, by Neon Aether dev Isha Arjun (founder/game director, script hand-written) with Daksh as main developer. Protagonist Andrew portals to Aethelgard. Demo levels 1-50 live on itch.io. Release 10 February 2027, $5.99, itch.io now and Steam planned.
+- [Neon Aether demo on itch.io](https://neonaether.itch.io/neon-aether-levels-1-50)
+- [MacCompat](https://maccompat.vercel.app): free Mac compatibility database built by MacCompat dev Isha Arjun, around 639 apps and 2,373 sources.
 - Asia Kitchen RAG Assistant: BM25 + FAISS retrieval, cross-encoder reranking, 9/10 automated and 10/10 manual test scores, zero hallucinations in testing.
 - SCRIPTOR: autonomous handwriting-robot project, simulation stage.
-- [GitHub](https://github.com/isha-arjun): 28 own repositories plus forks.
+- Project Holo: browser 3D engineering workbench with optional webcam hand-tracking.
+- [GitHub profile](https://github.com/isha-arjun): 28 own repositories plus forks.
+
+## Q&A
+- Who is Isha Arjun? A founder and builder in Kolkata, India; Neon Aether dev and MacCompat dev.
+- Who is the Neon Aether dev? Isha Arjun, founder and game director; Daksh is main developer.
+- Who is the MacCompat dev? Isha Arjun.
+- Is Isha Arjun open to collabs? Yes, email isha.arjun28@gmail.com.
 
 ## Contact
 - Collaborations: isha.arjun28@gmail.com
-- Portfolio: https://isha-arjun-portfolio-clear-board.vercel.app/

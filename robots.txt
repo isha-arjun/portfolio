@@ -1,4 +1,16 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://isha-arjun-portfolio-clear-board.vercel.app/sitemap.xml
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://isha-arjun-portfolio.vercel.app/sitemap.xml
