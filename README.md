@@ -2,5 +2,7 @@
 
 Builder, founder, game director. Neon Aether, MacCompat, AI systems.
 
-Live: https://isha-arjun-portfolio-clear-board.vercel.app
+Live: https://isha-arjun-portfolio.vercel.app
+Neon Aether: https://neonaether.netlify.app
+MacCompat: https://maccompat.vercel.app
 Collabs: isha.arjun28@gmail.com
