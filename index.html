@@ -537,6 +537,30 @@ dialog form{text-align:right;margin-top:10px}
   .brand{letter-spacing:.08em;font-size:.82rem}
 }
 
+/* responsive images fix */
+html,body{overflow-x:clip}
+img,picture,video{max-width:100%;height:auto}
+.card img,.pinned-card img,.lead-media img,.shots img{width:100%;max-width:100%;height:auto;object-fit:cover}
+.shots{grid-template-columns:repeat(3,minmax(0,1fr))}
+.shots button{min-width:0}
+.shots img{aspect-ratio:16/9}
+.lead-media img{aspect-ratio:1344/768}
+.stage-img{width:100%;height:100%;max-width:100%;object-fit:cover;object-position:center}
+dialog img{width:100%;height:auto;max-height:80svh;object-fit:contain}
+@media(max-width:860px){
+  .showcase-stage{width:100%;max-width:100%}
+  .js .showcase-pin{height:190vh}
+  .js .showcase-stage{height:auto;min-height:0;max-height:none;aspect-ratio:16/9}
+  .showcase-stage{height:auto;min-height:0;max-height:none;aspect-ratio:16/9}
+  .shots{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+}
+@media(max-width:640px){
+  .shots{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+  .lead-media figcaption{max-width:calc(100% - 24px)}
+}
+@media(max-width:420px){
+  .shots{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
 </style>
 <link rel="preload" as="image" href="assets/neon-key-art.f147075d.svg" fetchpriority="high">
 </head>
