@@ -22,4 +22,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://isha-arjun-portfolio.vercel.app/sitemap.xml
+Sitemap: https://isha-arjun.vercel.app/sitemap.xml

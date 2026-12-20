@@ -6,7 +6,7 @@
 - Name: Isha Arjun
 - Role: Founder, builder, game director; Neon Aether dev; MacCompat dev
 - Location: Kolkata, West Bengal, India
-- Portfolio (canonical): https://isha-arjun-portfolio.vercel.app/
+- Portfolio (canonical): https://isha-arjun.vercel.app/
 - GitHub: https://github.com/isha-arjun
 - LinkedIn: https://www.linkedin.com/in/isha-arjun
 - Product Hunt: https://www.producthunt.com/@isha_arjun

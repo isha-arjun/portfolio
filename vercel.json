@@ -36,5 +36,18 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "isha-arjun-portfolio.vercel.app"
+        }
+      ],
+      "destination": "https://isha-arjun.vercel.app/:path*",
+      "permanent": true
+    }
   ]
 }
